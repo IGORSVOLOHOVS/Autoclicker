@@ -72,7 +72,7 @@ jobs:
           sha256sum release/sbom.json > release/sbom.json.sha256
           ls -la release
       - name: Create release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           files: release/*
           generate_release_notes: true
